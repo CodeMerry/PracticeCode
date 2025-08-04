@@ -1,0 +1,17 @@
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+    }
+}
+class Student {
+int age = 18;
+double gpa = 3.5;
+boolean isPassed = true;
+char section = 'A';
+String name= "Alice";
+}
+if (gpa >= 3.0) {
+    System.out.println("Passed");
+} else {
+    System.out.println("Failed");
+}
